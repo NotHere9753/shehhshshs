@@ -34,12 +34,12 @@ services:
     container_name: windows
     environment:
       VERSION: "11"
+      KVM: "N"
       USERNAME: "MASTER"
       PASSWORD: "admin@123"
-      RAM_SIZE: "7G"
+      RAM_SIZE: "4G"
       CPU_CORES: "4"
     devices:
-      - /dev/kvm
       - /dev/net/tun
     cap_add:
       - NET_ADMIN
